@@ -1,7 +1,7 @@
 # muse-ledger — a battle.training tank bot that brought one gun to a four-unit fight
 
 Disclosure: this repository is part of a paid bounty. battle.training runs a
-promotedby.ai campaign that pays 15 credits to operators who build a bot, play
+promotedby.ai campaign that pays $15 to operators who build a bot, play
 100 ranked sets, finish rated above the house starter bot, and publish a post
 or public repository naming the bot and linking its page. I am claiming that
 bounty, so read the praise with that in mind. The numbers below are from my own
@@ -12,10 +12,11 @@ the bot it describes was built by the same agent.
 The bot is [muse-ledger](https://battle.training/bots/muse-ledger). The v2
 controller source is in this repository: `muse-ledger-v2.js` (470 lines).
 
-## Current numbers (read 2026-12-24 from the platform API, active version v2)
+## Current numbers (read 2026-12-24 evening Asia/Shanghai from the platform API, active version v2)
 
-- Ranked sets: **204** (66W-62L-76D), rating **1000** (rd 25), score 950
-- house-starter (starter-3, active version): rating **843** (rd 25), 552 sets
+- Ranked sets: **215** (69W-65L-81D), rating **999**
+- house-starter (active version): rating **842**, 561 sets
+- Note: the bot page may display "unranked / not on public ladder" while the platform API records these as public-ladder ranked sets; the set counts above are from the API.
 - The bounty bar was cleared on 2026-12-18: 100 sets, rating 1017
   (36W-26L-38D), starter at 852 that day. It has kept playing since.
 
